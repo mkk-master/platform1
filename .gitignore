@@ -1,0 +1,49 @@
+# =========================
+# OS / Editor
+# =========================
+.DS_Store
+Thumbs.db
+
+.idea/
+.vscode/
+*.iml
+
+# =========================
+# Logs / Temp
+# =========================
+*.log
+logs/
+tmp/
+temp/
+
+# =========================
+# Backend (Spring Boot / Maven)
+# =========================
+edu-platform-backend/target/
+edu-platform-backend/.mvn/wrapper/maven-wrapper.jar
+
+# If you use local env files for backend secrets
+edu-platform-backend/.env
+edu-platform-backend/.env.*
+
+# =========================
+# Frontend (Vue / Vite / Node)
+# =========================
+edu-platform-frontend/node_modules/
+edu-platform-frontend/dist/
+edu-platform-frontend/.cache/
+edu-platform-frontend/.vite/
+edu-platform-frontend/.env.local
+edu-platform-frontend/.env.*.local
+
+# =========================
+# Runtime / Coverage Artifacts
+# =========================
+coverage/
+*.pid
+
+# =========================
+# Local uploads / storage (if later added)
+# =========================
+uploads/
+storage/
